@@ -1,0 +1,348 @@
+<!--# ViLinh27.github.io-->
+<!--For my portfolio site.-->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"> -->
+    <title>Portfolio 2026-Linh Nguyen</title>
+    <link rel="stylesheet" href="/./styling/sassStyles.css">
+    <link rel="stylesheet" href="/./styling/visdevStyles.css">
+    <!--icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <!--- TOP BANNER --->
+    <header-component></header-component>
+    <!--end of banner-->
+    <!-- Nav bar-->
+    <navbar-component></navbar-component>
+    <!--end of nav bar-->
+    <!--main container-->
+    <div class="container">
+        <!--- PROJECT GRID --->
+        <h1>Visual Development and Illustration</h1>
+        <div class="project-grid">
+            <div class="projectType" id="visualDevelopment">
+                <h2>
+                    Visual Development
+                </h2>
+                <div id="wotm">
+                    <h3>Musical Animatic Concept</h3>
+                    <p>This project started because of my growing enthusiasm for the Epic The Musical phenomenon I've been seeing online.</p>
+                    <slideshow-component
+                        slideshow-title='[
+                            "Forest 1",
+                            "Forest 2"
+                        ]'
+                        slideshow-imgs='[
+                            "../../assets/art/wotm/forest-concept-001.jpg",
+                            "../../assets/art/wotm/forest-concept-002.png",
+                        ]'
+                        slideshow-captions='[
+                            "This is a forest concept to help visualize the environment. The grayscale is to simplify the rendering.",
+                            "This is the same forest concept but with a different sky lighting ",
+                        ]'
+                    ></slideshow-component>
+                    <slideshow-component
+                        slideshow-title='[
+                            "Forest 3"
+                        ]'
+                        slideshow-imgs='[
+                            "../../assets/art/wotm/forest-concept-003.jpg"
+                        ]'
+                        slideshow-captions='[
+                            "This is another forest visualization based on another greek vase"
+                        ]'
+                    ></slideshow-component>
+                    <slideshow-component 
+                        slideshow-title='[
+                            ""
+                        ]' 
+                        slideshow-imgs='[
+                            "../../assets/art/wotm/Odysseusolder.png"
+                        ]' 
+                        slideshow-captions='[
+                            "",
+                        ]'
+                    ></slideshow-component>
+                    <slideshow-component
+                        slideshow-title='[
+                            "",
+                            ""
+                        ]'
+                        slideshow-imgs='[
+                            "../../assets/art/wotm/Odysseusolder2_20260520133113.jpg",
+                            "../../assets/art/wotm/Odysseusolder2_20260520133105.jpg"
+                        ]'
+                        slideshow-captions='[
+                            "",
+                            ""
+                        ]'
+                    ></slideshow-component>
+                    <slideshow-component slideshow-title='[
+                        ""
+                    ]' slideshow-imgs='[
+                        "../../assets/art/wotm/youngerOdysseus.jpg"
+                    ]' slideshow-captions='[
+                        ""
+                    ]'></slideshow-component>
+                    <slideshow-component slideshow-title='[
+                        "",
+                        ""
+                    ]' slideshow-imgs='[
+                        "../../assets/art/wotm/athena-concept.jpg",
+                        "../../assets/art/wotm/athena-concept1.jpg"
+                    ]' slideshow-captions='[
+                        "",
+                        ""
+                    ]'></slideshow-component>
+                </div>
+                <!-- <div id="mlhe">
+                    <h3>Millicent Lost Her Eye</h3>
+                    <p>This is a game project I was trying to develop a story for, as the primary backbone of a visual novel game is the visuals and the story.</p>
+
+                    <h4>The original concept</h4>
+                    <p>The original concept was a horror short.</p>
+                    <slideshow-component slideshow-title='[
+                        "Dark Hallway Environment",
+                        "Eye Room"
+                    ]' slideshow-imgs='[
+                        "../../assets/art/MillieEye/darkHallway.jpg",
+                        "../../assets/art/MillieEye/eye_room.jpg"
+                    ]' slideshow-captions='[
+                        "This is a dark hallway because the ambiance was supposed to be creepy",
+                        "One of the characters collects eyeballs."
+                    ]'></slideshow-component>
+                    <slideshow-component slideshow-title='[
+                        "Millicent concept 01",
+                        "Ed concept 01"
+                    ]' slideshow-imgs='[
+                        "../../assets/art/MillieEye/Millie-concept001.jpg",
+                        "../../assets/art/MillieEye/Ed-concept001.jpg"
+                    ]' slideshow-captions='[
+                        "First character concept for Millicent",
+                        "First character concept for Ed"
+                    ]'></slideshow-component>
+                    <h4>The game concept.</h4>
+                    <p>Since this got turned into a game, I had to make a cover for the main menu. Here it is below:</p>
+                    <img src="../../assets/code/millie/main-menu-bg01.png" alt="" class=""/>
+
+                    <hr>
+
+                    <h5>Environments</h5>
+                    <slideshow-component slideshow-title='[
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                        ]' slideshow-imgs='[
+                                            "../../assets/code/millie/bgs/jarroom.png",
+                                            "../../assets/code/millie/bgs/hallway.png",
+                                            "../../assets/code/millie/bgs/diningroom.png",
+                                            "../../assets/code/millie/bgs/lobby.png",
+                                            "../../assets/code/millie/bgs/bedroom.png",
+                                            "../../assets/code/millie/bgs/office.png",
+                                            "../../assets/code/millie/bgs/library.png",
+                                            "../../assets/code/millie/bgs/frontdoor-open.png",
+                                        ]' slideshow-captions='[
+                                            "This is one of the rooms that came from the original short concept",
+                                            "The hallway also came from the original short concept.",
+                                            "Dining Room.",
+                                            "Lobby",
+                                            "bedroom",
+                                            "office",
+                                            "library",
+                                            "frontdoor open",
+                                        ]'></slideshow-component>
+                    <h5>Characters</h5>
+                </div> -->
+                <!-- <div id="dftb">
+                    <h3>Delivery For The Baker</h3>
+                    <p>This is another visual novel game but it's an ongoing project. The story is simpler but there's a bigger cast of characters to work with.</p>
+                    <slideshow-component slideshow-title='[
+                        "",
+                        ""
+                    ]' slideshow-imgs='[
+                        "",
+                        ""
+                    ]' slideshow-captions='[
+                        "",
+                        ""
+                    ]'></slideshow-component>
+                </div> -->
+            </div>
+            <div class="projectType" id="characterDesign">
+                <h2>Character Design</h2>
+                <div id="eah">
+                    <h3>Ever After High Redesign</h3>
+                    <slideshow-component slideshow-title='[
+                        "",
+                        ""
+                    ]' slideshow-imgs='[
+                        "../../assets/art/fanart/everafterhigh/ravem-outfits.png",
+                        "../../assets/art/fanart/everafterhigh/raven-head-designs.png",
+                    ]' slideshow-captions='[
+                        "",
+                        "",
+                    ]'></slideshow-component>
+                    <slideshow-component slideshow-title='[
+                            ""
+                        ]' slideshow-imgs='[
+                            "../../assets/art/fanart/everafterhigh/apple-outfits.png",
+                        ]' slideshow-captions='[
+                            ""
+                        ]'></slideshow-component>
+                    <slideshow-component slideshow-title='[
+                            "",
+                            ""
+                        ]' slideshow-imgs='[
+                            "../../assets/art/fanart/everafterhigh/screenshot-redraw_01_flat.png",
+                            "../../assets/art/fanart/everafterhigh/screenshot-redraw-ref.jpg",
+                        ]' slideshow-captions='[
+                            "",
+                            ""
+                        ]'></slideshow-component>
+                </div>
+                <!-- <div id="miab">
+                    <h3>Madness In a Bottle</h3>
+                    <slideshow-component slideshow-title='[
+                                            "",
+                                            ""
+                                        ]' slideshow-imgs='[
+                                            "",
+                                            ""
+                                        ]' slideshow-captions='[
+                                            "",
+                                            ""
+                                        ]'></slideshow-component>
+                </div> -->
+                <!-- <div id="tf3">
+                    <h3>Table for Three</h3>
+                    <slideshow-component slideshow-title='[
+                                            "",
+                                            ""
+                                        ]' slideshow-imgs='[
+                                            "",
+                                            ""
+                                        ]' slideshow-captions='[
+                                            "",
+                                            ""
+                                        ]'></slideshow-component>
+                </div> -->
+            </div>
+            <div class="projectType" id="illustration">
+                <h2>Illustration</h2>
+                <div id="nola">
+                    <h3>New Orleans Landscape</h3>
+                    <slideshow-component slideshow-title='[
+                                                            "Nola main",
+                                                            "",
+                                                            "",
+                                                            "",
+                                                            "",
+                                                            "",
+                                                            "",
+                                                        ]' slideshow-imgs='[
+                                                            "../../assets/art/NOLA-ghostsBG.png",
+                                                            "../../assets/art/NOLA/NOLA_001_referencePic.png",
+                                                            "../../assets/art/NOLA/NOLA_002_Linework.png",
+                                                            "../../assets/art/NOLA/NOLA_003_colour.png",
+                                                            "../../assets/art/NOLA/NOLA_004_shading01.png",
+                                                            "../../assets/art/NOLA/NOLA_004_shading02.png",
+                                                            "../../assets/art/NOLA/NOLA_005_shadingWLinework.png",
+                                                        ]' slideshow-captions='[
+                                                            "",
+                                                            "Reference picture",
+                                                            "",
+                                                            "",
+                                                            "",
+                                                            "",
+                                                            ""
+                                                        ]'></slideshow-component>
+                    <p>
+                        Scroll through the slideshow to see the process
+                    </p>
+                </div>
+                <div id="pubFigure">
+                    <h3>Public Figure Portraits</h3>
+                    <slideshow-component slideshow-title='[
+                                            "",
+                                            "",
+                                            ""
+                                        ]' slideshow-imgs='[
+                                            "../../assets/art/fanart/publicfigures/kevin-kreider.png",
+                                            "../../assets/art/fanart/publicfigures/amazinLeThi.png",
+                                            "../../assets/art/fanart/publicfigures/oscar-isaac.png"
+                                        ]' slideshow-captions='[
+                                            "",
+                                            "",
+                                            ""
+                                        ]'></slideshow-component>
+                </div>
+                <div id="selfPortraits">
+                    <h3>Self Portraits</h3>
+                    <!--change img src later-->
+                    <slideshow-component slideshow-title='[
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            ""
+                                        ]' slideshow-imgs='[
+                                            "../../assets/art/selfportrait-spiderverse/maindrawing.png",
+                                            "../../assets/art/selfportrait-spiderverse/ref.png",
+                                            "../../assets/art/selfportrait-spiderverse/00-sketch.png",
+                                            "../../assets/art/selfportrait-spiderverse/01-lineBASE.png",
+                                            "../../assets/art/selfportrait-spiderverse/02-shade1.png",
+                                            "../../assets/art/selfportrait-spiderverse/03-shade2.png",
+                                            "../../assets/art/selfportrait-spiderverse/04-shade3.png"
+                                        ]' slideshow-captions='[
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            "",
+                                            ""
+                                        ]'></slideshow-component>
+                </div>
+                <div id="dtiys">
+                    <h3>Draw This In Your Style</h3>
+                    <!--change img src later-->
+                    <slideshow-component slideshow-title='[
+                                            "",
+                                            ""
+                                        ]' slideshow-imgs='[
+                                            "",
+                                            ""
+                                        ]' slideshow-captions='[
+                                            "",
+                                            ""
+                                        ]'></slideshow-component>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--end of main container-->
+    <!--- FOOTER --->
+    <footer-component></footer-component>
+    <!--end of footer-->
+
+    <script src="/basicEffects.js"></script>
+
+    <script src="/components/header.js"></script>
+    <script src="/components/navbar.js"></script>
+    <script src="/components/footer.js"></script>
+    <script src="/components/slideshow-Component.js"></script>"
+</body>
+
+</html>
