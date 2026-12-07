@@ -34,6 +34,13 @@ body {
   color: #d9e3ff;
 }
 
+.dark-mode .toggle-btns {
+  background-image: url("../assets/icons/darkmodeicon.png");
+  background-repeat: no-repeat;
+  width: 108px;
+  height: 108px;
+}
+
 .container {
   display: flex;
   flex-direction: column;
@@ -66,6 +73,16 @@ table, th, td {
   right: 0;
   top: 0;
   margin: 1rem 1rem 0 0;
+  background-image: url("../assets/icons/lightmodeicon.png");
+  width: 108px;
+  height: 108px;
+  border: none;
+  background-color: transparent;
+  background-repeat: no-repeat;
+}
+
+.toggle-btns:hover, #home-dog-link:hover {
+  transform: scale(1.05);
 }
 
 .banner img {

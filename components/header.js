@@ -3,9 +3,9 @@ class Header extends HTMLElement {
     connectedCallback(){
         this.innerHTML = `
             <div class="banner">
-                <button class="toggle-btns" onclick="toggleDarkMode()">toggle dark mode</button>
+                <button id="dark-mode-toggle" class="toggle-btns" onclick="toggleDarkMode()"></button>
                 <a href="/">
-                     <img src="https://pbs.twimg.com/media/GKQQB2lW4AAwvFo?format=png&name=small" alt="dog" class="dog" />
+                     <img src="https://pbs.twimg.com/media/GKQQB2lW4AAwvFo?format=png&name=small" alt="dog"  id="home-dog-link" />
                 </a>
                 <h1 class="banner-title">Vi-Linh Nguyen</h1>
                 <p class="banner-desc">Visual Development & Illustration | Software Development | UX Research</p>
