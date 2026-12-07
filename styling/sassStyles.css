@@ -122,6 +122,12 @@ footer div {
   margin: 30px;
 }
 
+.f_btns, .modal-btn {
+  border: none;
+  background-color: transparent;
+  background-repeat: no-repeat;
+}
+
 .main-nav {
   margin: 0;
   padding: 0;
