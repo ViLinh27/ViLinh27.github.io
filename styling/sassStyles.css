@@ -98,6 +98,8 @@ table, th, td {
   align-items: center;
   align-content: center;
   background-color: #bdbbf2;
+  top: 0;
+  right: 0;
 }
 
 .banner-desc-responsive {
